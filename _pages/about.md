@@ -358,6 +358,6 @@ Wei Xie, **Haobo Jiang**, Yun Zhu, Jianjun Qian, Jin Xie
 * [2026.09] VALSE Webinar, “迈向通用三维表征与匹配的基础模型研究”
 
 # 🤝 Academic Services
-- Area Chair / IPC Member: ICIG 2026; Pacific Graphics 2026
+- Area Chair / IPC Member: ICIG 2026; Pacific Graphics 2026; ACM MM 2027
 - Conference Reviewer: CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, ACM MM, AAAI
 - Journal Reviewer: IEEE TPAMI, IEEE TIP, IEEE TNNLS, IEEE TCSVT, IEEE TVCG, IEEE RAL, PR
