@@ -29,6 +29,8 @@ My long-term goal is to develop spatially intelligent agents that can understand
 
 
 # 🔥 News
+- *2026.12*: &nbsp; I was invited to serve as an Area Chair for **ACM MM 2027**.
+- *2026.12*: &nbsp;🎉 One paper was accepted by ***Computer Graphics Forum***.
 - *2026.11*: &nbsp;🎉 One paper was accepted by ***IEEE Transactions on Pattern Analysis and Machine Intelligence***.
 - *2026.07*: &nbsp; I was invited to serve as an Area Chair for **ICIG 2026** and as an International Program Committee (IPC) Member for **Pacific Graphics 2026**.
 - *2026.06*: &nbsp;🎉 Our paper FUSER is selected as 🏆***CVPR 2026 Best Paper Award Candidate***. It is the first point cloud-centric 3D reconstruction foundation model for feed-forward multiview registration without any pairwise matching or global synchronization.
@@ -134,8 +136,23 @@ Kangjian Zhu, **Haobo Jiang#**, Jianjun Qian, Jin Xie
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Computer Graphics Forum 2026</div><img src='images/O-CDT-CGF2026' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Reward‐Driven Learning of Concise CAD Command Sequences From Point Clouds](https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.70660) ([**Code**](https://github.com/Yijie-Ding/O-CDT))
+
+Yijie Ding, **Haobo Jiang#**, Yang Liu, Jianmin Zheng
+
+- Point-to-CAD reconstruction is formulated as a Markov decision process, using conciseness as a learning signal.
+- Offline imitation pretraining and entropy-bounded online refinement are combined to generate compact and geometrically faithful CAD command sequences.
+- Extend the action space with revolution operations and free-form Bézier sketches, supported by a new dataset of 166K CAD models.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/ZeroMatch-CVPR2025.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
+  
 
 [Zero-shot RGB-D Point Cloud Registration with Pre-trained Large Vision Model](https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_Zero-shot_RGB-D_Point_Cloud_Registration_with_Pre-trained_Large_Vision_Model_CVPR_2025_paper.pdf) ([**Code**](https://github.com/Jiang-HB/ZeroMatch))
 
