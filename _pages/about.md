@@ -29,6 +29,7 @@ My long-term goal is to develop spatially intelligent agents that can understand
 
 
 # 🔥 News
+- *2026.12*: &nbsp; I have joined **Alibaba Group** as a **Visiting Scholar** for industry–academia collaboration with **AMap**.
 - *2026.12*: &nbsp; I was invited to serve as an Area Chair for **ACM MM 2027**.
 - *2026.12*: &nbsp;🎉 One paper was accepted by ***Computer Graphics Forum***.
 - *2026.11*: &nbsp;🎉 One paper was accepted by ***IEEE Transactions on Pattern Analysis and Machine Intelligence***.
@@ -136,12 +137,12 @@ Kangjian Zhu, **Haobo Jiang#**, Jianjun Qian, Jin Xie
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Computer Graphics Forum 2026</div><img src='images/O-CDT-CGF2026' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Computer Graphics Forum 2026</div><img src='images/O-CDT-CGF2026.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Reward‐Driven Learning of Concise CAD Command Sequences From Point Clouds](https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.70660) ([**Code**](https://github.com/Yijie-Ding/O-CDT))
 
-Yijie Ding, **Haobo Jiang#**, Yang Liu, Jianmin Zheng
+Yijie Ding, **Haobo Jiang**, Yang Liu, Jianmin Zheng
 
 - Point-to-CAD reconstruction is formulated as a Markov decision process, using conciseness as a learning signal.
 - Offline imitation pretraining and entropy-bounded online refinement are combined to generate compact and geometrically faithful CAD command sequences.
